@@ -1,11 +1,9 @@
 {
-  "name": "polyagent",
+  "name": "@sakshii-aptiil/polyagent",
   "version": "0.1.0",
   "description": "Universal CLI orchestrator for AI coding agents: Claude, Codex, Cursor, Gemini and more",
   "type": "module",
-  "bin": {
-    "polyagent": "./bin/polyagent.js"
-  },
+  "bin": "./bin/polyagent.js",
   "scripts": {
     "dev": "node bin/polyagent.js"
   },
