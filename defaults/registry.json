@@ -1,0 +1,70 @@
+{
+  "agents": [
+    {
+      "id": "claude",
+      "label": "Claude Code",
+      "check": "claude --version",
+      "invoke": "claude -p \"{{prompt}}\" --output-format json",
+      "outputFormat": "json",
+      "jsonPath": "result",
+      "color": "cyan"
+    },
+    {
+      "id": "codex",
+      "label": "OpenAI Codex",
+      "check": "codex --version",
+      "invoke": "codex -q \"{{prompt}}\"",
+      "outputFormat": "text",
+      "color": "green"
+    },
+    {
+      "id": "cursor",
+      "label": "Cursor",
+      "check": "cursor --version",
+      "invoke": "cursor -p \"{{prompt}}\" --output-format json --print",
+      "outputFormat": "json",
+      "jsonPath": "response",
+      "color": "magenta"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini CLI",
+      "check": "gemini --version",
+      "invoke": "gemini -p \"{{prompt}}\"",
+      "outputFormat": "text",
+      "color": "yellow"
+    },
+    {
+      "id": "opencode",
+      "label": "OpenCode",
+      "check": "opencode --version",
+      "invoke": "opencode run \"{{prompt}}\"",
+      "outputFormat": "text",
+      "color": "blue"
+    },
+    {
+      "id": "aider",
+      "label": "Aider",
+      "check": "aider --version",
+      "invoke": "aider --message \"{{prompt}}\" --no-git --yes",
+      "outputFormat": "text",
+      "color": "red"
+    },
+    {
+      "id": "goose",
+      "label": "Goose",
+      "check": "goose --version",
+      "invoke": "goose run \"{{prompt}}\"",
+      "outputFormat": "text",
+      "color": "white"
+    },
+    {
+      "id": "amazonq",
+      "label": "Amazon Q Developer",
+      "check": "q --version",
+      "invoke": "q chat --trust-all-tools \"{{prompt}}\"",
+      "outputFormat": "text",
+      "color": "greenBright"
+    }
+  ]
+}
